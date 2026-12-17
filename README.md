@@ -1050,7 +1050,7 @@ CloudWatch alarms monitor CPU utilization for both the application and ERP datab
 
 Automated RDS snapshots are created and retained for recovery.
 
-![RDS Snapshots](screenshots/rds-snapshots.png)
+![RDS Snapshots](screenshots/screenshots/screenshots/rds-snapshots.png)
 
 ### 10. 🌎 Cross-Region Disaster Recovery
 
